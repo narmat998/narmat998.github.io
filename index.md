@@ -20,6 +20,7 @@
 - [walker oop](17-walker)
 - [fireworks](18-fireworks)
 - [Ball oop demo](19-ball)
+- [Connected Nodes](20-nodes)
 
 ## Projects
 - [Interactive Scene](scene)
