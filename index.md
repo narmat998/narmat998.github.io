@@ -21,6 +21,7 @@
 - [fireworks](18-fireworks)
 - [Ball oop demo](19-ball)
 - [Connected Nodes](20-nodes)
+- [inheritance](21-inheriance)
 
 ## Projects
 - [Interactive Scene](scene)
