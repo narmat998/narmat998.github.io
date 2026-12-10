@@ -30,4 +30,4 @@
 
 
 ## non class related
-- [test repo](testrepo)
+- [test repo](test-repo)

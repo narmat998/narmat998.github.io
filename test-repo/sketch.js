@@ -1,10 +1,11 @@
 
 
+let clone;
+let cloneimg;
 
-
-
-function setup() {
+async function setup() {
   createCanvas(windowWidth, windowHeight, WEBGL); 
+  clone = await loadModel('clone.obj', true);
 }
 
 function draw() {
@@ -15,5 +16,5 @@ function draw() {
   rotateY(frameCount * 0.01); 
 
   normalMaterial(); 
-  box(200); 
+  model(clone);
 }
